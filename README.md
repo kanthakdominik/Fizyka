@@ -1,8 +1,8 @@
 # Fizyka — od matury rozszerzonej do pierwszego roku politechniki
 
-**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/Fizyka](https://kanthakdominik.github.io/Fizyka/)**
+**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/bazy-wiedzy/fizyka](https://kanthakdominik.github.io/bazy-wiedzy/fizyka/)**
 
-[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/)
+[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/bazy-wiedzy/)
 
 Otwarta, samodzielna ścieżka nauki fizyki na dwóch poziomach: **matury rozszerzonej** oraz **kursu fizyki z pierwszego roku studiów technicznych** (z rachunkiem różniczkowym i całkowym). Repozytorium jest pomyślane jako darmowa pomoc do nauki przed maturą i studiami, w trakcie pierwszych semestrów albo do odświeżenia wiedzy po latach.
 
